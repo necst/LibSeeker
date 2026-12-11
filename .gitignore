@@ -1,0 +1,15 @@
+# Compiled Python bytecode
+__pycache__/
+*.py[cod]
+
+# Log files
+*.log
+
+# files for testing
+.libraries/
+libraries/
+
+# dataset
+dataset/
+struct2vec/
+expl/
